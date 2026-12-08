@@ -3,6 +3,8 @@
 > Feira orgânica de pequenos produtores entregue em casa, por assinatura.
 > MVP feito com **HTML, CSS e JavaScript puros**, sem framework, sem build e sem banco de dados próprio.
 
+### Como foi construído — Desenvolvido com assistência de IA generativa. Eu defini o problema, o modelo de assinatura e as funcionalidades do MVP, revisei o código e testei a landing, o plano personalizado e o painel antes de publicar.
+
 **🔗 Aplicação publicada:** https://alanmsilva94.github.io/cesta-viva/ · **Repositório:** https://github.com/alanmsilva94/cesta-viva
 
 ![Landing page](docs/screenshots/landing.png)
